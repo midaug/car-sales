@@ -1,1 +1,1 @@
-window.sessionStorage.setItem('last_date','202610')
+window.sessionStorage.setItem('last_date','202611')
